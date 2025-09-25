@@ -24,6 +24,7 @@ screenshots/ — все скриншоты
 
 📸 Скриншоты работы
 
+<img width="973" height="501" alt="image" src="https://github.com/user-attachments/assets/b6003404-34b5-442e-b0a7-2a58f8e184cc" />
 <img width="1286" height="374" alt="image" src="https://github.com/user-attachments/assets/abe6220e-cd7b-4118-88c7-43c91cad8936" />
 <img width="955" height="251" alt="image" src="https://github.com/user-attachments/assets/67909409-b710-4a80-a04d-0755283f3418" />
 <img width="989" height="314" alt="image" src="https://github.com/user-attachments/assets/ac96b4ca-d530-484a-8b94-41c0bbddbd01" />
